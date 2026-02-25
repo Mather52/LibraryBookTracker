@@ -1,0 +1,4 @@
+[2026-02-25T23:56:58.688115500] INVALID OPERATION: "Invalid Book:Author:12345:1" InvalidISBNException: ISBN must be exactly 13 digits.
+[2026-02-25T23:59:09.134517300] GLOBAL ERROR: "Search" InvalidFileNameException: The catalog file must end with .txt
+[2026-02-26T00:06:06.882747100] INVALID OPERATION: "Invalid:Line:123" MalformedBookEntryException: Add format must be Title:Author:ISBN:Copies
+[2026-02-26T00:25:52.655979] INVALID: "Java:Mather:123" MalformedBookEntryException: Invalid line format
